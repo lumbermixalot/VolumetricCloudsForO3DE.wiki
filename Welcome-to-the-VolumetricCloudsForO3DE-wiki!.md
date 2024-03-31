@@ -1,5 +1,0 @@
-For game developers that want to learn how to use this Gem in their games, start here:  
-User Guide For Game Developers
-
-For engine/graphics developers that want to learn the internals of Volumetric Cloudscapes rendering, as implemented in this Gem, start here:  
-Graphics engineers deep dive into VolumetricCloudsForO3DE
